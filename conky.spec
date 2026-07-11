@@ -26,7 +26,7 @@
 %bcond_without	xinerama
 
 Name:		conky
-Version:	1.22.3
+Version:	1.24.2
 Release:	2
 Summary:	A lightweight system monitor
 License:	GPLv3+
@@ -161,8 +161,8 @@ mkdir -p %{buildroot}%{_datadir}/vim/vimfiles/ftdetect/
 install -m 644 extras/vim/ftdetect/conkyrc.vim %{buildroot}%{_datadir}/vim/vimfiles/ftdetect/
 
 # move compiled files into correct builtroot path
-mv %{buildroot}/nano/ %{buildroot}/%{_datadir}/nano/
-mv %{buildroot}/vim/syntax %{buildroot}/%{_datadir}/vim/vimfiles
+#mv %{buildroot}/nano/ %{buildroot}/%{_datadir}/nano/
+mv %{buildroot}%{_datadir}/vim/syntax %{buildroot}/%{_datadir}/vim/vimfiles
 
 # remove empty buildroot dir
 rm -rf %{buildroot}/vim
