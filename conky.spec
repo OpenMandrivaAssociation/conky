@@ -30,6 +30,7 @@ Version:	1.24.2
 Release:	3
 Summary:	A lightweight system monitor
 License:	GPLv3+
+Group:		Monitoring
 Url:		https://github.com/brndnmtthws/conky
 Source0:	https://github.com/brndnmtthws/conky/archive/v%{version}/%{name}-%{version}.tar.gz
 Patch0:		conky-1.13.1-dont_require_git.patch
