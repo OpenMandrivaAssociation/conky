@@ -27,7 +27,7 @@
 
 Name:		conky
 Version:	1.24.2
-Release:	2
+Release:	3
 Summary:	A lightweight system monitor
 License:	GPLv3+
 Url:		https://github.com/brndnmtthws/conky
