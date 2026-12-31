@@ -105,6 +105,9 @@ that displays any information on your desktop.
 %prep
 %autosetup -p1
 
+# Bundled spdlog calls std::abort() without including <cstdlib>.
+sed -i 's/std::abort()/::abort()/g' 3rdparty/spdlog/include/spdlog/common.h
+
 # our tolua++ is linked with lua 5.3
 #sed -i \
 #	-e 's|\(LUA REQUIRED\) lua5.1 lua-5.1 lua51 lua|\1 lua>=5.3|' \
